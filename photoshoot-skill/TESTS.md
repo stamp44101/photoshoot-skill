@@ -7,7 +7,7 @@
 | Coverage | All 12 RETOUCH garments × Casual + High-Fashion (24 sets, 240 images, all Pass) |
 | First-try pass | 25/30 yield test, 47/50 full run, 140/140 on the last 7 garments |
 | Cost | 2.75 credits per image (10 images per board = 27.5) |
-| Output | Drive "SHER PHOTOSHOOT SKILL - OUTPUT", one folder per garment with Casual/ and High-Fashion/. Sheet tab PHOTOSHOOT rows 3–306 |
+| Output | Drive "SHER PHOTOSHOOT SKILL - OUTPUT", reorganized 2026-12-02 to `<Character>/Product + Location/<Board>/<Garment>/` (Kristy 6 garments, Claire 6). Sheet tab PHOTOSHOOT rows 3–306 |
 
 ### Still to test
 - A face-hold line for close and sunset shots (face drift was the main Borderline cause).

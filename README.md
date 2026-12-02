@@ -21,7 +21,7 @@ Say: "photoshoot [garment] ด้วย [character] casual / high-fashion".
 You get:
 - 10 images per board, 2.75 credits each (27.5 per board)
 - one row per image in the `PHOTOSHOOT` tab, with Preview and QA
-- Drive "SHER PHOTOSHOOT SKILL - OUTPUT" → `<Garment>/Casual/` and `<Garment>/High-Fashion/`
+- Drive "SHER PHOTOSHOOT SKILL - OUTPUT" → `<Character>/Product + Location/High-Fashion/<Garment>/` and `<Character>/Product + Location/Casual/<Garment>/` (same layout as the character folders in SHER/WEAVE)
 
 ## Why GPT Image 2.6
 In the A/B test it held the garment in 4 of 4 and the face in 4 of 4. Nano Banana Pro got the garment wrong in 2 of 4. Nano Banana Pro stays as the fallback when GPT blocks a prompt. Details in `TESTS.md`.

@@ -102,6 +102,14 @@ Add the rows to the PHOTOSHOOT tab. Put each value under the column with the sam
 | Preview | The image, shown in the cell from its Higgs image URL: `=IMAGE("<url>")` |
 | QA | Pass, Borderline or Fail, with the reason and how many times it was made again |
 
+Save each image to the Drive folder SHER PHOTOSHOOT SKILL - OUTPUT, character first, then board, then garment:
+
+```
+SHER PHOTOSHOOT SKILL - OUTPUT/<Character>/Product + Location/<High-Fashion | Casual>/<Garment>/<Garment-with-hyphens>_<Character>_<Board>_<NN>.png
+```
+
+Write the garment folder with spaces (Pink Clara Set), the board folder as High-Fashion or Casual, and make any folder that is missing. Never make a garment folder at the top or a board folder inside a garment folder.
+
 When step 1 ran, also give the new options in chat, in the same shape as the ones in Project Inputs.
 
 ## Iteration
